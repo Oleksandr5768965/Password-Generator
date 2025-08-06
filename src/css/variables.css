@@ -1,0 +1,16 @@
+:root {
+    --white: #fff;
+    --black: #000;
+    --grey950: #08070B;
+    --grey900: #14131B;
+    --grey850: #18171F;
+    --grey800: #24232C;
+    --grey700: #54535B;
+    --grey600: #817D92;
+    --grey200: #E6E5EA;
+    --green200: #A4FFAF;
+    --yellow300: #F8CD65;
+    --orange400: #FB7C58;
+    --red500: #F64A4A;
+    --text-preset: "JetBrains Mono", monospace;
+}

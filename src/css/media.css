@@ -1,0 +1,43 @@
+@media screen and (min-width: 768px) {
+    body {
+        padding:133px 0 0 0;
+    }
+    main {
+        max-width:540px;
+    }
+    .first-section-container {
+        & h1 {
+            font-size: 24px;
+        }
+    }
+    .password-preview-section {
+        padding:16px 32px;
+        & span {
+            font-size: 32px;
+        } 
+
+    }
+    .second-section-container {
+        padding:24px 32px;
+        .input-range-label-container {
+                .character-counter {
+                    font-size: 32px;
+                }
+            }
+    }
+    .password-preview-strength-container {
+        margin-bottom:32px;
+        .password-strength-status-container {
+            span {
+                font-size: 21px;
+            }
+        }
+    }
+    footer {
+        .author-info {
+            p {
+                font-size: 19px;
+            }
+        }
+    }
+}
